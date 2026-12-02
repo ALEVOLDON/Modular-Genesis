@@ -1,0 +1,14 @@
+# Normalize line endings
+* text=auto
+
+# Binary audio, DAW & media assets
+*.vcv binary
+*.als binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.flac binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
